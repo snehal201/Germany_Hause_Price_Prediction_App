@@ -180,12 +180,15 @@
 </div>
 
 <script>
-const STATES = ["Nordrhein_Westfalen","Sachsen","Bremen","Bayern","Berlin","Hessen",
-  "Hamburg","Baden_Wuerttemberg","Thueringen","Sachsen_Anhalt","Other"];
+const STATES = ["Baden_Wuerttemberg","Bayern","Berlin","Brandenburg","Bremen","Hamburg","Hessen","Mecklenburg_Vorpommern","Niedersachsen",
+  "Nordrhein_Westfalen","Rheinland_Pfalz","Saarland","Sachsen","Sachsen_Anhalt","Schleswig_Holstein","Thueringen","Other"];
 const HEATING = ["central_heating","floor_heating","district_heating",
   "gas_heating","oil_heating","self_contained_central_heating"];
 
-const pretty = s => s.replace(/_/g, " ").replace(/\b\w/g, c => c.toUpperCase());
+const LABELS = {Baden_Wuerttemberg:"Baden-Württemberg", Thueringen:"Thüringen",
+  Mecklenburg_Vorpommern:"Mecklenburg-Vorpommern", Nordrhein_Westfalen:"Nordrhein-Westfalen",
+  Rheinland_Pfalz:"Rheinland-Pfalz", Sachsen_Anhalt:"Sachsen-Anhalt", Schleswig_Holstein:"Schleswig-Holstein"};
+const pretty = s => LABELS[s] || s.replace(/_/g, " ").replace(/\b\w/g, c => c.toUpperCase());
 const eur = n => "€" + n.toLocaleString("en-US", {maximumFractionDigits:0});
 const $ = id => document.getElementById(id);
 

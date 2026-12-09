@@ -33,6 +33,12 @@ def train():
         print("Error: Dataset missing 'regio1' or 'state' column.")
         return
 
+    # Two state names arrive double-encoded (e.g. "Baden_WÃ¼rttemberg"), so the
+    # app's "Baden_Wuerttemberg" / "Thueringen" never matched them. Use ASCII names.
+    df['state'] = df['state'].astype(str)
+    df.loc[df['state'].str.startswith('Baden_W'), 'state'] = 'Baden_Wuerttemberg'
+    df.loc[df['state'].str.startswith('Th') & df['state'].str.endswith('ringen'), 'state'] = 'Thueringen'
+
     df = df.drop_duplicates()
     df = df[df["livingSpace"] != 0]
 

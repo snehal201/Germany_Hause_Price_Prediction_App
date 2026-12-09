@@ -63,8 +63,23 @@ with col_input:
             year_constructed = st.number_input("Year Built", 1900, 2025, 2015, step=1)
         with c2:
             selected_state = st.selectbox("State", [
-                'Nordrhein_Westfalen', 'Sachsen', 'Bremen', 'Bayern', 'Berlin',
-                'Hessen', 'Hamburg', 'Baden_Wuerttemberg', 'Thueringen', 'Sachsen_Anhalt', 'Other'
+                'Baden_Wuerttemberg',
+                'Bayern',
+                'Berlin',
+                'Brandenburg',
+                'Bremen',
+                'Hamburg',
+                'Hessen',
+                'Mecklenburg_Vorpommern',
+                'Niedersachsen',
+                'Nordrhein_Westfalen',
+                'Rheinland_Pfalz',
+                'Saarland',
+                'Sachsen',
+                'Sachsen_Anhalt',
+                'Schleswig_Holstein',
+                'Thueringen',
+                'Other',
             ])
             selected_heating = st.selectbox("Heating", [
                 'central_heating', 'floor_heating', 'district_heating',

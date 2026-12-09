@@ -41,9 +41,23 @@ FEATURES = [
 ]
 
 STATES = [
-    "Nordrhein_Westfalen", "Sachsen", "Bremen", "Bayern", "Berlin",
-    "Hessen", "Hamburg", "Baden_Wuerttemberg", "Thueringen",
-    "Sachsen_Anhalt", "Other",
+    "Baden_Wuerttemberg",
+    "Bayern",
+    "Berlin",
+    "Brandenburg",
+    "Bremen",
+    "Hamburg",
+    "Hessen",
+    "Mecklenburg_Vorpommern",
+    "Niedersachsen",
+    "Nordrhein_Westfalen",
+    "Rheinland_Pfalz",
+    "Saarland",
+    "Sachsen",
+    "Sachsen_Anhalt",
+    "Schleswig_Holstein",
+    "Thueringen",
+    "Other",
 ]
 
 HEATING = [
