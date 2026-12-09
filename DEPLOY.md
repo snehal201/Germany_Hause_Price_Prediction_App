@@ -66,7 +66,7 @@ Open `https://<your-project>.vercel.app/api/predict` in a browser. A healthy
 deployment returns:
 
 ```json
-{"status":"ok","modelLoaded":true,"r2":0.71, ...}
+{"status":"ok","modelLoaded":true,"r2":0.77, ...}
 ```
 
 If `modelLoaded` is `false`, the `detail` field says why. Then open the root

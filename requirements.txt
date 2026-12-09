@@ -6,7 +6,7 @@
 # model/housing_model.pkl. Check yours locally with:
 #     python -c "import sklearn; print(sklearn.__version__)"
 # then pin it below. A mismatch usually still unpickles but can warn or fail.
-scikit-learn==1.5.2
-pandas==2.2.3
-numpy==2.0.2
-joblib==1.4.2
+scikit-learn==1.7.2
+pandas==2.3.3
+numpy==2.2.6
+joblib==1.5.3
